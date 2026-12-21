@@ -126,3 +126,26 @@
   #focus .scene-phase { opacity:.6; }
 }
 @media(max-width:700px) { #focus .focus-grid { grid-template-columns:1fr; } #focus .focus-card { padding:22px; } }
+
+/* Publications refresh (Dec 2026): stats, citation badges, cards, placeholders. */
+.pub-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 8px}
+.pub-stats>div{padding:16px 10px;text-align:center;border:1px solid var(--line);border-radius:12px;background:linear-gradient(155deg,var(--accent-surface),var(--bg))}
+.pub-stats strong{display:block;font-size:26px;line-height:1.1;letter-spacing:-.5px;color:var(--link)}
+.pub-stats span{font-size:11px;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.pub-stats-note{font-size:11px;color:var(--muted);margin:0 0 22px;text-align:right}
+.cite-badge{display:inline-block;margin:0 0 8px 6px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:11px;font-weight:600;font-variant-numeric:tabular-nums;vertical-align:top}
+#Research .publication{padding:20px;border:1px solid var(--line);border-radius:14px;margin-bottom:18px;background:var(--bg);transition:box-shadow .2s ease,transform .2s ease,border-color .2s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ #Research .publication:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--link) 35%,var(--line));box-shadow:0 12px 28px color-mix(in srgb,var(--link) 10%,transparent)}
+}
+#Research .publication-image{border-radius:10px}
+.pub-placeholder{min-height:108px;align-self:stretch;background:linear-gradient(145deg,#6961c9,#207f88);color:#fff;text-align:center}
+.pub-placeholder span{font-size:17px;font-weight:700;line-height:1.35;letter-spacing:.2px;padding:14px}
+.publication[data-topic="Agents"] .pub-placeholder{background:linear-gradient(145deg,#6961c9,#9990ee)}
+.publication[data-topic="Post-training"] .pub-placeholder{background:linear-gradient(145deg,#207f88,#60b8b2)}
+.publication[data-topic="Efficient learning"] .pub-placeholder{background:linear-gradient(145deg,#b7791f,#e0a458)}
+#Research h3{font-size:16px;line-height:1.45}
+h2{position:relative;padding-bottom:8px}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:42px;height:3px;border-radius:2px;background:linear-gradient(90deg,#6961c9,#207f88)}
+.portrait{box-shadow:0 10px 28px color-mix(in srgb,var(--link) 18%,transparent)}
+@media(max-width:520px){.pub-stats{grid-template-columns:repeat(2,1fr)}#Research .publication{padding:16px}.pub-placeholder{min-height:84px;width:180px}}
