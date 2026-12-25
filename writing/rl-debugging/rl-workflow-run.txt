@@ -1,0 +1,43 @@
+
+Batch 1 sampled at RL step 0
+gold=48  correct=2/16
+'#### 48'  reward=1  advantage=+0.875
+'###  1042'  reward=0  advantage=-0.125
+responses=32  generated_tokens=292  reward=0.1875  kept=32  update_tokens=292
+replay='#### 48'  prefix=278  actions=8  advantage=+0.875  KV shape=(1, 4, 278, 12)
+  action 5  drew=' ' p=0.43124  top='#' p=0.51848  wrong ratio=0.83174
+max cached vs full logit difference=1.43e-06
+positive tokens=48  negative tokens=244
+microbatch=8  max gradient difference=6.64e-09
+microbatch=3  max gradient difference=5.94e-09
+reset inside loop  max gradient difference=0.00929
+  pass=1  loss=+0.0257  max|r-1|=0.000001  clipped=0.0%  grad_norm=0.1017
+  pass=2  loss=+0.0169  max|r-1|=0.415435  clipped=9.2%  grad_norm=0.0739
+  pass=3  loss=+0.0142  max|r-1|=0.586305  clipped=17.8%  grad_norm=0.0702
+
+Batch 2 sampled at RL step 3
+responses=32  generated_tokens=251  reward=0.1875  kept=32  update_tokens=251
+  pass=1  loss=-0.0037  max|r-1|=0.000001  clipped=0.0%  grad_norm=0.0986
+  pass=2  loss=-0.0086  max|r-1|=0.284542  clipped=0.4%  grad_norm=0.0930
+  pass=3  loss=-0.0132  max|r-1|=0.443351  clipped=10.4%  grad_norm=0.0674
+
+Batch 3 sampled at RL step 6
+responses=32  generated_tokens=245  reward=0.3438  kept=32  update_tokens=245
+  pass=1  loss=-0.0013  max|r-1|=0.000001  clipped=0.0%  grad_norm=0.2353
+  pass=2  loss=-0.0097  max|r-1|=0.313206  clipped=4.9%  grad_norm=0.2125
+  pass=3  loss=-0.0173  max|r-1|=0.411104  clipped=8.6%  grad_norm=0.1705
+
+Batch 4 sampled at RL step 9
+responses=32  generated_tokens=261  reward=0.3750  kept=32  update_tokens=261
+  pass=1  loss=+0.0180  max|r-1|=0.000001  clipped=0.0%  grad_norm=0.1865
+  pass=2  loss=+0.0133  max|r-1|=0.282643  clipped=1.9%  grad_norm=0.1530
+  pass=3  loss=+0.0085  max|r-1|=0.489209  clipped=6.1%  grad_norm=0.1166
+
+RL optimizer steps = 12
+
+CPU wall time by stage, excluding warm start and test
+rl.prefill     8 calls  8.33 ms
+rl.decode      8 calls  30.30 ms
+rl.score       8 calls  1.61 ms
+rl.update      12 calls  728.57 ms
+Greedy test exact match = 0/4
