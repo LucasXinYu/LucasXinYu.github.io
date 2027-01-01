@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization</title>
+<meta name="description" content="Research by Xin Yu and colleagues. Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization">
+<link rel="canonical" href="https://lucasxinyu.github.io/papers/pbsd/">
+<meta name="citation_title" content="Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization">
+<meta name="citation_author" content="Xin Yu">
+<meta name="citation_author" content="Liuchen Liao">
+<meta name="citation_author" content="Yiwen Zhang">
+<meta name="citation_author" content="Yingchen Yu">
+<meta name="citation_author" content="Lingzhou Xue">
+<meta name="citation_author" content="Qinzhen Guo">
+<meta name="citation_publication_date" content="2026/05/06">
+<meta name="citation_arxiv_id" content="2605.05040">
+<meta name="citation_abstract_html_url" content="https://lucasxinyu.github.io/papers/pbsd/">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://lucasxinyu.github.io/papers/pbsd/arXiv-2605.05040v2.pdf">
+<script src="../../Source_files/theme.js?v=1"></script>
+<link rel="stylesheet" href="../../Source_files/academic.css?v=5">
+<link rel="stylesheet" href="../../papers/reading.css">
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a href="../../" class="brand">Xin Yu</a><div class="paper-nav"><a href="../">All papers</a></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+  <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/>
+  </svg>
+  <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+  </svg>
+</button></nav></header>
+<main id="main" class="reading">
+<article><div class="label">arXiv 2605.05040v2 · 6 May 2026 · Revised 21 August 2026</div>
+<h1>Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization</h1><p class="byline"><strong>Xin Yu</strong>, Liuchen Liao, Yiwen Zhang, Yingchen Yu, Lingzhou Xue, Qinzhen Guo</p>
+<nav class="actions" aria-label="Paper links"><a href="arXiv-2605.05040v2.pdf" class="main-action">Read PDF ↗</a><a href="https://arxiv.org/abs/2605.05040">arXiv ↗</a><a href="#cite">Cite this paper</a></nav>
+<section><h2>Abstract</h2><p class="abstract">On-policy distillation is an efficient alternative to reinforcement learning, offering dense token-level training signals. However, its reliance on a stronger external teacher has driven recent work on on-policy self-distillation, where the same model serves as both teacher and student under different prompt contexts. Yet, existing self-distillation methods largely reduce learning to KL matching toward the context-augmented teacher model. This approach often suffers from training instability and can degrade reasoning performance over time. Moreover, self-distillation from the same model with prompt augmentation lacks the exploratory diversity provided by a genuine external teacher. To address these limitations, we move beyond fixed-teacher KL matching and propose Preference-Based Self-Distillation (PBSD), which revisits on-policy self-distillation through a reward-regularized perspective. Instead of directly matching the teacher distribution, we derive a reward-regularized objective whose analytic optimum is a reward-reweighted teacher distribution, yielding a target policy provably superior to the original teacher under this objective. Practically, PBSD optimizes preference gaps between teacher and student samples while maintaining on-policy student sampling. We support this framework with a statistical analysis of the induced preference-learning problem, formally establishing when on policy self-distillation is preferable to learning from an external teacher in our setting. Experiments on mathematical reasoning and tool-use benchmarks across multiple model scales demonstrate that PBSD consistently achieves the strongest average performance among comparable baselines, showing improved training stability over prior self-distillation baselines while preserving token efficiency.</p><p class="fine">Original PDF · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></section>
+<section id="cite"><div class="cite-title"><h2>BibTeX</h2><a href="citation.bib" download>Download .bib ↓</a></div>
+<pre><code>@misc{yu2026pbsd,
+  title = {{Preference-Based Self-Distillation: Beyond KL Matching via Reward Regularization}},
+  author = {Yu, Xin and Liao, Liuchen and Zhang, Yiwen and Yu, Yingchen and Xue, Lingzhou and Guo, Qinzhen},
+  year = {2026},
+  eprint = {2605.05040},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2605.05040}
+}</code></pre></section>
+</article><footer><a href="../">← All papers</a><a href="../../#Research">Xin Yu · Home</a></footer>
+</main></body></html>

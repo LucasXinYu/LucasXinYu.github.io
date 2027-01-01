@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns</title>
+<meta name="description" content="Research by Ziyu Zhao and colleagues. ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns">
+<link rel="canonical" href="https://lucasxinyu.github.io/papers/expertweaver/">
+<meta name="citation_title" content="ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns">
+<meta name="citation_author" content="Ziyu Zhao">
+<meta name="citation_author" content="Tong Zhu">
+<meta name="citation_author" content="Xin Yu">
+<meta name="citation_author" content="Zhi Zhang">
+<meta name="citation_author" content="Tiantian Fan">
+<meta name="citation_author" content="Jinluan Yang">
+<meta name="citation_author" content="Kun Kuang">
+<meta name="citation_author" content="Zhongyu Wei">
+<meta name="citation_author" content="Fei Wu">
+<meta name="citation_author" content="Yu Cheng">
+<meta name="citation_publication_date" content="2026/09/29">
+<meta name="citation_conference_title" content="International Conference on Machine Learning">
+<meta name="citation_volume" content="306">
+<meta name="citation_firstpage" content="163040">
+<meta name="citation_lastpage" content="163058">
+<meta name="citation_abstract_html_url" content="https://lucasxinyu.github.io/papers/expertweaver/">
+<meta name="citation_language" content="en">
+<script src="../../Source_files/theme.js?v=1"></script>
+<link rel="stylesheet" href="../../Source_files/academic.css?v=5">
+<link rel="stylesheet" href="../../papers/reading.css">
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a href="../../" class="brand">Xin Yu</a><div class="paper-nav"><a href="../">All papers</a></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+  <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/>
+  </svg>
+  <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+  </svg>
+</button></nav></header>
+<main id="main" class="reading">
+<article><div class="label">ICML 2026 · 29 September 2026</div>
+<h1>ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns</h1><p class="byline">Ziyu Zhao, Tong Zhu, <strong>Xin Yu</strong>, Zhi Zhang, Tiantian Fan, Jinluan Yang, Kun Kuang, Zhongyu Wei, Fei Wu, Yu Cheng</p>
+<nav class="actions" aria-label="Paper links"><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ce/zhao26ce.pdf" class="main-action">Read PDF ↗</a><a href="https://proceedings.mlr.press/v306/zhao26ce.html">PMLR ↗</a><a href="#cite">Cite this paper</a></nav>
+<section><h2>Abstract</h2><p class="abstract">Mixture-of-Experts (MoE) scales model capacity while preserving computational efficiency through sparse expert activation. However, training high-quality MoEs from scratch is prohibitively expensive. An alternative is to convert pretrained dense models into sparse MoEs. Existing dense-to-MoE methods fall into two categories: dynamic structural pruning that converts dense models into MoEs with moderate sparsity to balance performance and efficiency, and downcycling approaches that use pretrained dense models to initialize highly sparse MoEs. However, existing methods break the intrinsic activation patterns within dense models, leading to suboptimal expert construction. In this work, we argue that the Gated Linear Unit (GLU) provides a natural blueprint for dense-to-MoE conversion. We show that the fine-grained neuron-wise activation patterns of GLU reveal a coarse-grained structure, uncovering an inherent MoE architecture composed of consistently activated universal neurons and dynamically activated specialized neurons. Leveraging this discovery, we introduce ExpertWeaver, a training-free framework that partitions neurons according to their activation patterns and constructs shared experts and specialized routed experts with layer-adaptive configurations. Experiments demonstrate that ExpertWeaver outperforms existing methods, both as a training-free dynamic structural pruning technique and as a downcycling strategy for MoE initialization.</p></section>
+<section id="cite"><div class="cite-title"><h2>BibTeX</h2><a href="citation.bib" download>Download .bib ↓</a></div>
+<pre><code>@inproceedings{pmlr-v306-zhao26ce,
+  title = {{ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns}},
+  author = {Ziyu Zhao and Tong Zhu and Xin Yu and Zhi Zhang and Tiantian Fan and Jinluan Yang and Kun Kuang and Zhongyu Wei and Fei Wu and Yu Cheng},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series = {Proceedings of Machine Learning Research},
+  volume = {306},
+  pages = {163040--163058},
+  year = {2026},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/zhao26ce.html}
+}</code></pre></section>
+</article><footer><a href="../">← All papers</a><a href="../../#Research">Xin Yu · Home</a></footer>
+</main></body></html>

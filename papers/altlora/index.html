@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections</title>
+<meta name="description" content="Research by Xin Yu and colleagues. AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections">
+<link rel="canonical" href="https://lucasxinyu.github.io/papers/altlora/">
+<meta name="citation_title" content="AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections">
+<meta name="citation_author" content="Xin Yu">
+<meta name="citation_author" content="Yujia Wang">
+<meta name="citation_author" content="Jinghui Chen">
+<meta name="citation_author" content="Lingzhou Xue">
+<meta name="citation_publication_date" content="2025/05/18">
+<meta name="citation_arxiv_id" content="2505.12455">
+<meta name="citation_abstract_html_url" content="https://lucasxinyu.github.io/papers/altlora/">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://lucasxinyu.github.io/papers/altlora/arXiv-2505.12455v2.pdf">
+<script src="../../Source_files/theme.js?v=1"></script>
+<link rel="stylesheet" href="../../Source_files/academic.css?v=5">
+<link rel="stylesheet" href="../../papers/reading.css">
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a href="../../" class="brand">Xin Yu</a><div class="paper-nav"><a href="../">All papers</a></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+  <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/>
+  </svg>
+  <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+  </svg>
+</button></nav></header>
+<main id="main" class="reading">
+<article><div class="label">arXiv 2505.12455v2 · 18 May 2025 · Revised 27 September 2025</div>
+<h1>AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections</h1><p class="byline"><strong>Xin Yu</strong>, Yujia Wang, Jinghui Chen, Lingzhou Xue</p>
+<nav class="actions" aria-label="Paper links"><a href="arXiv-2505.12455v2.pdf" class="main-action">Read PDF ↗</a><a href="https://arxiv.org/abs/2505.12455">arXiv ↗</a><a href="#cite">Cite this paper</a><a href="https://doi.org/10.52202/085713-1258">NeurIPS 2025 ↗</a><a href="https://github.com/LucasXinYu/AltLoRA">Code ↗</a></nav>
+<section><h2>Abstract</h2><p class="abstract">Low-Rank Adaptation (LoRA) has emerged as an effective technique for reducing memory overhead in fine-tuning large language models. However, it often suffers from sub-optimal performance compared with full fine-tuning since the update is constrained in the low-rank space. Recent variants such as LoRA-Pro attempt to mitigate this by adjusting the gradients of the low-rank matrices to approximate the full gradient. However, LoRA-Pro&#x27;s solution is not unique, and different solutions can lead to significantly varying performance in ablation studies. Besides, to incorporate momentum or adaptive optimization design, approaches like LoRA-Pro must first compute the equivalent gradient, causing a higher memory cost close to full fine-tuning. A key challenge remains in integrating momentum properly into the low-rank space with lower memory cost. In this work, we propose AltLoRA, an alternating projection method that avoids the difficulties in gradient approximation brought by the joint update design, meanwhile integrating momentum without higher memory complexity. Our theoretical analysis provides convergence guarantees and further shows that AltLoRA enables stable feature learning and robustness to transformation invariance. Extensive experiments across multiple tasks demonstrate that AltLoRA outperforms LoRA and its variants, narrowing the gap toward full fine-tuning while preserving superior memory efficiency.</p><p class="fine">Original PDF · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></section>
+<section id="cite"><div class="cite-title"><h2>BibTeX</h2><a href="citation.bib" download>Download .bib ↓</a></div>
+<pre><code>@misc{yu2025altlora,
+  title = {{AltLoRA: Towards Better Gradient Approximation in Low-Rank Adaptation with Alternating Projections}},
+  author = {Yu, Xin and Wang, Yujia and Chen, Jinghui and Xue, Lingzhou},
+  year = {2025},
+  eprint = {2505.12455},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2505.12455}
+}</code></pre></section>
+</article><footer><a href="../">← All papers</a><a href="../../#Research">Xin Yu · Home</a></footer>
+</main></body></html>

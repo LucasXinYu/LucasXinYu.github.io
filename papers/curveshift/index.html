@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CurveShift: Is Agent Progress Scalar? Separating Level from Shape</title>
+<meta name="description" content="Research by Hanwen Xing and colleagues. CurveShift: Is Agent Progress Scalar? Separating Level from Shape">
+<link rel="canonical" href="https://lucasxinyu.github.io/papers/curveshift/">
+<meta name="citation_title" content="CurveShift: Is Agent Progress Scalar? Separating Level from Shape">
+<meta name="citation_author" content="Hanwen Xing">
+<meta name="citation_author" content="Pengyun Wang">
+<meta name="citation_author" content="BingXu Meng">
+<meta name="citation_author" content="Kumail Alhamoud">
+<meta name="citation_author" content="Xiang Li">
+<meta name="citation_author" content="Jicheng Wang">
+<meta name="citation_author" content="Xin Yu">
+<meta name="citation_author" content="Xinyang Han">
+<meta name="citation_author" content="Xiaomin Li">
+<meta name="citation_author" content="Philip Torr">
+<meta name="citation_author" content="Yuexing Hao">
+<meta name="citation_publication_date" content="2026/07/31">
+<meta name="citation_arxiv_id" content="2608.00355">
+<meta name="citation_abstract_html_url" content="https://lucasxinyu.github.io/papers/curveshift/">
+<meta name="citation_language" content="en">
+<meta name="citation_pdf_url" content="https://lucasxinyu.github.io/papers/curveshift/arXiv-2608.00355v1.pdf">
+<script src="../../Source_files/theme.js?v=1"></script>
+<link rel="stylesheet" href="../../Source_files/academic.css?v=5">
+<link rel="stylesheet" href="../../papers/reading.css">
+</head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav-inner" aria-label="Main navigation"><a href="../../" class="brand">Xin Yu</a><div class="paper-nav"><a href="../">All papers</a></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+  <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20.5 13.2A8.5 8.5 0 0 1 10.8 3.5a8.5 8.5 0 1 0 9.7 9.7Z"/>
+  </svg>
+  <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+  </svg>
+</button></nav></header>
+<main id="main" class="reading">
+<article><div class="label">arXiv 2608.00355v1 · 31 July 2026</div>
+<h1>CurveShift: Is Agent Progress Scalar? Separating Level from Shape</h1><p class="byline">Hanwen Xing, Pengyun Wang, BingXu Meng, Kumail Alhamoud, Xiang Li, Jicheng Wang, <strong>Xin Yu</strong>, Xinyang Han, Xiaomin Li, Philip Torr, Yuexing Hao</p>
+<nav class="actions" aria-label="Paper links"><a href="arXiv-2608.00355v1.pdf" class="main-action">Read PDF ↗</a><a href="https://arxiv.org/abs/2608.00355">arXiv ↗</a><a href="#cite">Cite this paper</a></nav>
+<section><h2>Abstract</h2><p class="abstract">Progress in large language models is often summarized using a single scalar measure, such as a time horizon, a latent ability estimate, or an aggregate benchmark score. These summaries capture the overall performance, but they do not test whether progress is distributed differently across task difficulty. We find that most of the apparent shift in gains toward harder tasks does not reflect a change in the shape of the difficulty-response curve. On METR time-horizon data, a single Rasch model with rising ability reproduces this pattern, so it is largely explained by ceiling effects rather than a qualitative change in capability. This echoes how the choice of metric can make claimed emergent abilities look like a property of the models themselves. We then identify a smaller hard-task effect that survives this control. Isolating it is difficult on agentic benchmarks, because newer models are usually run with newer agentic harnesses, so a gain on hard tasks cannot be assigned to the model or its scaffold. We break the confound with LiveCodeBench, a public competitive programming benchmark that runs no agentic scaffold while pairing dated models with an exogenous difficulty ordering. After accounting for the rise in overall ability, models released after September 2024 still gain on the hardest problems beyond what their easy and medium performance predicts, by about +0.40 logits under our most conservative assumption, raising the hard-problem solve rate from roughly 18% to 25%. The effect is led by the strongest reasoning models and holds for hard tasks that need only short reasoning, not autonomy over long horizons. We present this as a result specific to competitive programming, since our clean identification rests on a single coding benchmark. We release the LiveCodeBench Difficulty Panel (66 dated models x 1,055 problems) and our analysis code.</p><p class="fine">Original PDF · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></section>
+<section id="cite"><div class="cite-title"><h2>BibTeX</h2><a href="citation.bib" download>Download .bib ↓</a></div>
+<pre><code>@misc{xing2026curveshift,
+  title = {{CurveShift: Is Agent Progress Scalar? Separating Level from Shape}},
+  author = {Xing, Hanwen and Wang, Pengyun and Meng, BingXu and Alhamoud, Kumail and Li, Xiang and Wang, Jicheng and Yu, Xin and Han, Xinyang and Li, Xiaomin and Torr, Philip and Hao, Yuexing},
+  year = {2026},
+  eprint = {2608.00355},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.00355}
+}</code></pre></section>
+</article><footer><a href="../">← All papers</a><a href="../../#Research">Xin Yu · Home</a></footer>
+</main></body></html>

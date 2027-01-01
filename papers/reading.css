@@ -1,0 +1,26 @@
+.reading{max-width:844px;margin:0 auto;padding:52px 26px 32px}
+.reading h1{font-size:clamp(28px,4vw,40px);line-height:1.19;letter-spacing:-.032em;margin:10px 0 18px;text-wrap:balance}
+.reading h2{font-size:23px;letter-spacing:-.02em;margin:0 0 13px}
+.reading h3{font-size:19px;letter-spacing:-.014em;line-height:1.38;margin:5px 0}
+.reading h3 a{color:var(--text)}
+.reading h3 a:hover{color:var(--link)}
+.paper-nav{margin-left:auto;font-size:14px}
+.site-header .theme-toggle{margin-left:0}
+.reading strong{color:var(--text);font-weight:630}
+.reading section{margin:0 0 38px;scroll-margin-top:16px}
+.label,.line{font-size:13px;font-weight:550;line-height:1.5;color:var(--link)}
+.byline{color:var(--muted);font-size:16px;line-height:1.68}
+.actions,.topics,.cite-title,.reading footer,.line{display:flex;gap:12px 21px;flex-wrap:wrap;align-items:baseline;font-size:14px}
+.actions,.topics{align-items:center;margin-bottom:30px;padding:4px 0 25px;border-bottom:1px solid var(--line)}
+.main-action{color:var(--bg);background:var(--link);border-radius:6px;padding:6px 15px;font-weight:600}
+.main-action:hover{text-decoration:none;filter:brightness(1.12)}
+.reading .abstract{font-family:Georgia,"Times New Roman",serif;line-height:1.69;font-size:18px}
+.fine{font-size:13px;color:var(--muted);margin:9px 0}
+.reading pre{border-radius:8px;background:var(--soft);padding:18px 21px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:13px;margin:0}
+.cite-title,.reading footer,.line{justify-content:space-between}
+.reading footer{font-size:14px;padding:22px 0;border-top:1px solid var(--line)}
+.entry{padding:19px 0;border-top:1px solid var(--line)}
+.entry p{font-size:14px;line-height:1.56;color:var(--muted);margin:7px 0 0}
+.line{font-size:13px;gap:5px 11px}.line a+a{margin-left:9px}.line span:last-child{white-space:nowrap}
+@media (max-width:570px){.reading{padding:32px 20px 25px}.reading h2{font-size:21px}.reading h3{font-size:17px}.reading .abstract{font-size:17px}.actions,.topics{gap:10px 15px}.reading pre{padding:14px;font-size:12px}.byline{font-size:15px}.reading footer{font-size:13px}.nav-inner{gap:12px}.paper-nav{font-size:13px}}
+@media print{.site-header,.actions,.topics,.reading footer,.cite-title a{display:none}.reading{padding:0}.entry,.reading pre{break-inside:avoid}}
